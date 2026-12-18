@@ -56,12 +56,15 @@ These are small projects I made using C# and the .NET Framework.
 
 ## Projects
 
-* [Car Insurance](https://github.com/ew-aolcc/Basic-C-Sharp-Projects) – A console/MVC application that calculates
+* [Car Insurance](https://github.com/ew-aolcc/Basic-C-Sharp-Projects/tree/main/CarInsurance) – A MVC application
+  that calculates
   monthly car insurance quotes based on user age, driving history, and coverage options.
-* [Boolean Logic & Operators](https://github.com/ew-aolcc/Basic-C-Sharp-Projects) – Console applications demonstrating
+* [Boolean Logic & Operators](https://github.com/ew-aolcc/Basic-C-Sharp-Projects/tree/main/BooleanLogic) – Console
+  applications demonstrating
   comparison operators, conditional branching, and user input validation.
-* [Object-Oriented Programming Exercises](https://github.com/ew-aolcc/Basic-C-Sharp-Projects) – Projects implementing
-  classes, inheritance, interfaces, polymorphism, and exception handling.
+* [Entity framework code first](https://github.com/ew-aolcc/Basic-C-Sharp-Projects/tree/main/StudentApp) – Simple
+  getting started with EF
+  code first.
 
 ## Skills Gained
 
